@@ -1,1 +1,0 @@
-import{at as e,it as t,n,vt as r}from"./chunks/framework.DBVReILN.js";var i=JSON.parse(`{"title":"Settings","description":"","frontmatter":{},"headers":[],"relativePath":"settings.md","filePath":"settings.md"}`),a={name:`settings.md`};function o(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",20)]])}var s=n(a,[[`render`,o]]);export{i as __pageData,s as default};
